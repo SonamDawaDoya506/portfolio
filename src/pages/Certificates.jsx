@@ -1,5 +1,6 @@
-
+import '../index.css'
 import { useState } from 'react'
+import { FileText } from 'lucide-react'
 
 const certificateFiles = import.meta.glob(
   '../assets/certificates/*',
@@ -26,7 +27,7 @@ export default function Certificates() {
   const [selected, setSelected] = useState(null)
 
   return (
-    <section className="container-page">
+    <section className="container-page1">
       <h1 className="mt-3 text-4xl font-bold sm:text-5xl">
         Certificates Album
       </h1>
@@ -40,7 +41,7 @@ export default function Certificates() {
         {certificates.map((certificate, index) => (
           <article
             key={certificate.url}
-            className="surface overflow-hidden rounded-xl border border-[var(--border)]"
+            className="certificate-card"
           >
             <button
               type="button"
@@ -55,11 +56,13 @@ export default function Certificates() {
                     className="h-full w-full object-contain transition duration-300 hover:scale-105"
                   />
                 ) : (
-                  <div className="text-center">
-                    <span className="text-5xl">📜</span>
-                    <p className="accent mt-3 text-sm font-semibold">
-                      PDF CERTIFICATE
-                    </p>
+                  <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-b from-slate-800/40 to-slate-900/80 p-6">
+                    <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-blue-400/20 bg-blue-500/10 text-blue-400 shadow-inner">
+                      <FileText size={32} strokeWidth={1.75} />
+                    </div>
+                    <span className="rounded-full border border-slate-700/70 bg-slate-800/80 px-3 py-1 text-xs font-semibold tracking-wider text-slate-300">
+                      PDF DOCUMENT
+                    </span>
                   </div>
                 )}
               </div>

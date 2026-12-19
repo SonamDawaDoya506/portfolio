@@ -1,4 +1,4 @@
-
+import '../index.css'
 const experience = [
   {
     // import project images dynamically using require.context
@@ -117,73 +117,81 @@ export default function Experience() {
           ))}
         </ul>
       </div>
-      <section className="mt-14">
-        <div>
-          <h1 className="mt-2 text-4xl font-bold text-left sm:text-5xl">
-            Education
-          </h1>
-          <ul className="mt-6 space-y-4">
-            <p className="muted text-justify flex gap-3 text-xl font-semibold tracking-wide">
-              2022 - 2026
-            </p>
-            <li className="muted text-justify flex gap-3">
-              <span className="ml-18 accent">★</span>
-              Bachelor of Science in Data Science, Sherubtse College, Royal University of Bhutan
-            </li>
-          </ul>
-        </div>
-        <div>
-          <ul className="mt-6 space-y-4">
-            <p className="muted text-justify flex gap-3 text-xl font-semibold tracking-wide">
-              2020 - 2021
-            </p>
-            <li className="muted text-justify flex gap-3">
-              <span className="ml-18 accent">★</span>
-              High School, Science Stream, Tendruk Central School, Royal Education Council of Bhutan
-            </li>
-            <li className="muted text-justify flex gap-3">
-              <span className="ml-18 accent">★</span>
-              Served as SAP Captain for a year, 2021
-            </li>
-          </ul>
-        </div>
-        <div>
-          <ul className="mt-6 space-y-4">
-            <p className="muted text-justify flex gap-3 text-xl font-semibold tracking-wide">
-              2018 - 2019
-            </p>
-            <li className="muted text-justify flex gap-3">
-              <span className="ml-18 accent">★</span>
-              Middle School, Dorokha Central School, Royal Education Council of Bhutan
-            </li>
-            <li className="muted text-justify flex gap-3">
-              <span className="ml-18 accent">★</span>
-              Served as Health-Vice Captain for a year, 2018
-            </li>
-          </ul>
-        </div>
-        <div>
-          <ul className="mt-6 space-y-4">
-            <p className="muted text-justify flex gap-3 text-xl font-semibold tracking-wide">
-              2009 - 2017
-            </p>
-            <li className="muted text-justify flex gap-3">
-              <span className="ml-18 accent">★</span>
-              Lower School, Dorokha Central School, Royal Education Council of Bhutan
-            </li>
-            <li className="muted text-justify flex gap-3">
-              <span className="ml-18 accent">★</span>
-              Served as House Captain for a year, 2017
-            </li>
-            <li className="muted text-justify flex gap-3">
-              <span className="ml-18 accent">★</span>
-              Awarded Best House Captain for a year, 2017
-            </li>
-            <li className="muted text-justify flex gap-3">
-              <span className="ml-18 accent">★</span>
-              Awarded Best Student of the Month(August), 2017
-            </li>
-          </ul>
+      <section className="education-section text-justify ">
+        <h1 className="text-4xl font-bold text-left sm:text-5xl">
+          Education
+        </h1>
+
+        <div className="education-list">
+
+          {/* Bachelor's Degree */}
+          <div className="education-card">
+            <span className="education-year">2022 – 2026</span>
+            <h3>Bachelor of Science in Data Science</h3>
+            <ul>
+              <li>
+                <span className="education-star font-[Inter]">★</span>
+                Sherubtse College, Royal University of Bhutan
+              </li>
+            </ul>
+          </div>
+
+          {/* High School */}
+          <div className="education-card">
+            <span className="education-year">2020 – 2021</span>
+            <h3>High School – Science Stream</h3>
+            <ul>
+              <li>
+                <span className="education-star">★</span>
+                Tendruk Central School, Royal Education Council of Bhutan
+              </li>
+              <li>
+                <span className="education-star font-[Inter]">★</span>
+                Served as SAP Captain for a year, 2021
+              </li>
+            </ul>
+          </div>
+
+          {/* Middle School */}
+          <div className="education-card">
+            <span className="education-year">2018 – 2019</span>
+            <h3>Middle School</h3>
+            <ul>
+              <li>
+                <span className="education-star font-[Inter]">★</span>
+                Dorokha Central School, Royal Education Council of Bhutan
+              </li>
+              <li>
+                <span className="education-star font-[Inter]">★</span>
+                Served as Health-Vice Captain for a year, 2018
+              </li>
+            </ul>
+          </div>
+
+          {/* Lower School */}
+          <div className="education-card">
+            <span className="education-year">2009 – 2017</span>
+            <h3>Lower School</h3>
+            <ul>
+              <li>
+                <span className="education-star">★</span>
+                Sengdhyen Lower Secondary School, Royal Education Council of Bhutan
+              </li>
+              <li>
+                <span className="education-star font-[Inter]">★</span>
+                Served as House Captain for a year, 2017
+              </li>
+              <li>
+                <span className="education-star font-[Inter]">★</span>
+                Awarded Best House Captain, 2017
+              </li>
+              <li>
+                <span className="education-star font-[Inter]">★</span>
+                Awarded Best Student of the Month (August), 2017
+              </li>
+            </ul>
+          </div>
+
         </div>
       </section>
     </section>

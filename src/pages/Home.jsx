@@ -1,4 +1,5 @@
-
+import profileImg from '../assets/images/profile.jpg'
+import backgroundImg from '../assets/images/bg.jpg'
 import {
   ArrowDownRight,
   ArrowRight,
@@ -7,13 +8,16 @@ import { Link } from 'react-router-dom'
 
 const skills = [
   'Python',
+  'Excel',
   'Machine Learning',
-  'Data Analysis',
-  'React',
+  'Deep Learning',
   'Django',
   'SQL',
-  'GIS',
+  'QGIS',
   'Data Visualisation',
+  'Data Analysis',
+  'Database Management',
+  'Big Data'
 ]
 
 const featuredProjects = [
@@ -45,20 +49,54 @@ const featuredProjects = [
 
 export default function Home() {
   return (
-    <div className="space-y-8 sm:space-y-8">
-      <section className="flex flex-col">
-        <div
-          className="mb-7 flex w-fit items-center gap-2 rounded-full border px-4 py-2 text-sm"
-          style={{ borderColor: 'var(--border)', color: 'var(--muted)' }}
-        >
-          <span
-            className="h-2 w-2 rounded-full"
-            style={{ background: 'var(--accent)' }}
-          />
-          Data Science & Data Analytics 
-        </div>
+    
+    <div className="space-y-8 -mt-12 relative min-h-screen ">
 
-        <p className="muted mb-4 text-sm font-medium uppercase tracking-[0.22em]">
+       {/* Subtle Mountain / Texture Background Overlay */}
+      {/* <div 
+        className="absolute inset-0 bg-cover bg-bottom opacity-35 mix-blend-luminosity pointer-events-none">       
+          <img
+            src={backgroundImg}
+            alt="Profile"
+            className='h-full w-full object-cover object-buttom'
+          />
+      </div> */}
+  
+        {/* TOP ROW: Pill on Left + Photo on Right */}
+        <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+          
+          {/* Left: Data Science Pill */}
+          <div
+            className="flex w-fit items-center gap-2 rounded-full border px-4 py-1 text-xs"
+            style={{ borderColor: 'var(--border)', color: 'var(--muted)' }}
+          >
+            <span
+              className="h-2 w-2 rounded-full"
+              style={{ background: 'var(--accent)' }}
+            />
+            Data Science & Data Analytics
+          </div>
+
+          <div>
+            <span className='text-5xl sm:text-6xl xl:text-7xl font-extrabold tracking-tight leading-tight'>
+              SONAM DAWA <span className='text-[#0088ff]'>DOYA</span>
+            </span>
+          </div>
+
+          {/* Right: Profile Photo */}
+          <div className="flex-shrink-0">
+            <img
+              src={profileImg}
+              alt="Profile"
+              className="w-48 h-48 sm:w-56 sm:h-56 rounded-full object-cover shadow-2xl border-2"
+              style={{ borderColor: 'var(--border)' }}
+            />
+          </div>
+
+        </div>
+        
+      <section className="flex flex-col">
+        <p className="muted mb-4 text-sm font-[shantell_sans] uppercase tracking-[0.22em]">
           Hello, welcome to my portfolio
         </p>
 
@@ -67,7 +105,7 @@ export default function Home() {
           <span className="accent"> meaningful solutions.</span>
         </h1>
 
-        <p className="muted text-center mt-6 text-justify text-lg">
+        <p className="text-center mt-6 text-lg">
           I am a detail-oriented Data Science graduate with strong analytical, data validation, and 
           problem-solving skills. Experienced in data analysis, dashboard development, GIS mapping, 
           and maintaining accurate records through internship projects at Sherubtse College. Proficient 
@@ -157,7 +195,7 @@ export default function Home() {
                 {project.title}
               </h3>
 
-              <p className="muted mt-3 min-h-[84px] text-sm leading-7">
+              <p className=" mt-3 min-h-[84px] text-sm leading-7">
                 {project.description}
               </p>
 

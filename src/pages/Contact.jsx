@@ -16,7 +16,7 @@ const contacts = [
   {
     label: 'GitHub',
     detail: 'Explore my repositories',
-    href: 'https://github.com/SitherDorji112/capstone_dashboard_southern_Bhutan',
+    href: 'https://github.com/SonamDawaDoya506',
     icon: CodeXml,
   },
   {

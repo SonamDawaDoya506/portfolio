@@ -207,7 +207,7 @@ button {
 }
 
 .container-page {
-  width: min(1120px, calc(100% - 40px));
+  width: min(1200px, calc(100% - 40px));
   margin-inline: auto;
 }
 
@@ -229,5 +229,132 @@ button {
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: #0e1017;
+  background-image: 
+    radial-gradient(circle at 50% 5%, rgba(99, 102, 241, 0.16) 0%, transparent 65%),
+    radial-gradient(circle at 85% 30%, rgba(56, 189, 248, 0.08) 0%, transparent 45%);
+  background-attachment: fixed;
+  color: #f8fafc;
+}
+
+.container-page1 {
+  width: min(1200px, calc(100% - 40px));
+  background-color: var(--background);
+  margin-inline: auto;
+}
+
+.certificate-card {
+  background: linear-gradient(
+    145deg,
+    rgba(30, 41, 59, 0.45) 0%,
+    rgba(15, 23, 42, 0.75) 100%
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(96, 165, 250, 0.45);
+  box-shadow: 0 14px 30px -6px rgba(0, 0, 0, 0.5),
+              0 0 20px rgba(59, 130, 246, 0.15);
+}
+
+/* technical focus */
+.technical-focus {
+  display: inline-block;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+/* Education section */
+.education-section {
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.education-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.education-card {
+  position: relative;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: linear-gradient(
+    135deg,
+    /* #111827, */
+    #172554,
+    #111827
+  );
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+
+.education-year {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  background: var(--surface-hover);
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.education-card h3 {
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+  font-weight: 650;
+}
+
+.education-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.education-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.education-star {
+  flex-shrink: 0;
+  color: var(--accent);
+  margin-top: 0.15rem;
+}
+
+@media (max-width: 768px) {
+  .education-list {
+    grid-template-columns: 1fr;
   }
 }

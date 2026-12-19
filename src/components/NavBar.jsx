@@ -32,13 +32,14 @@ export default function Navbar() {
     <nav
       className="navbar lg:navbar-expand bg-1 fg-2 sticky top-0 z-50 border-b backdrop-blur-xl"
       style={{
-        background: 'color-mix(in srgb, var(--bg) 90%, transparent)',
+        background: 'color-mix(in srgb, var(--background) 90%, transparent)',
         borderColor: 'var(--border)',
       }}
     >
       <div className="container-fluid container-page flex h-[72px] items-center justify-between">
         <Link to="/" className="navbar-brand text-lg font-bold tracking-tight">
-          <span className="accent">Portfolio</span>
+          <span className="accent font-['Shantell_Sans',cursive]">MY </span>
+          PORTFOLIO
         </Link>
 
         {/* Desktop Nav Links */}
@@ -62,7 +63,6 @@ export default function Navbar() {
           aria-label="Toggle navigation"
           style={{ borderColor: 'var(--border)' }}
         >
-          {/* Using Lucide icons or falling back to CSS icon */}
           <Menu size={18} />
         </button>
 
@@ -72,11 +72,11 @@ export default function Navbar() {
           className="drawer drawer-end"
           id="navbarNavMenu"
         >
-          <div className="drawer-header flex items-center justify-between p-4">
+          <div className="flex items-center justify-between p-4 border-b border-[var(--border)]">
             <h5 className="drawer-title font-bold" id="navbarNavMenuLabel">Menu</h5>
             <button
               type="button"
-              className="btn-close"
+              className="btn-close p-1"
               onClick={toggleDrawer}
               aria-label="Close"
             >
